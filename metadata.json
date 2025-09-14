@@ -1,0 +1,5 @@
+{
+  "name": "CareerVision",
+  "description": "An AI-powered career counselor that analyzes your skills to predict your ideal job role, identify skill gaps, and generate a personalized roadmap with real-time job openings.",
+  "requestFramePermissions": []
+}
